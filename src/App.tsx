@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import IntersectObserver from '@/components/common/IntersectObserver';
 
 import routes from './routes';
@@ -30,6 +31,7 @@ const App: React.FC = () => {
         </main>
       </div>
       <Toaster />
+      <SpeedInsights />
       {/*</RouteGuard>*/}
       {/*</AuthProvider>*/}
     </Router>
